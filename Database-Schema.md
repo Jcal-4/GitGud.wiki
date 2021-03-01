@@ -1,1 +1,1 @@
-Schema of the PostgreSQL database
+## Schema of the PostgreSQL database
