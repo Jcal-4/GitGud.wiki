@@ -1,1 +1,1 @@
-## Welcome to the GitGud project wiki!
+## Welcome to the GitGud project Wiki!
