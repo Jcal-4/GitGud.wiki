@@ -22,6 +22,7 @@ settings, user's questions, and responses, user's topics and tags
 * Logged in users can post questions
 * Logged in users can edit and delete their own question
 * All users can view a sampling of the most recent post
+* All users can search topics and questions
 
 ### 4. Topics
 
