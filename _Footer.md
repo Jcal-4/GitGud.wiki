@@ -1,7 +1,9 @@
+**Users
+
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | id            | integer   | not null, primary key |
 | first_name    | varchar   | not null              |
 | last_name     | varchar   | not null              |
-| password_hash | varchar   | required              |
+| password_hash | varchar   | not null              |
 | email         | varchar   | not null, unique      |
