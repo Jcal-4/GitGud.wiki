@@ -36,3 +36,12 @@
 |-------------|-----------|-----------------------|---|---|
 | id          | integer   | not null, primary key |   |   |
 | name        | varchar   | not null              |   |   |
+
+
+
+##postsTopics
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| postId      | integer   | not null, foreign key |
+| topicId     | integer   | not null, foreign key |
