@@ -17,3 +17,5 @@
 | userId      | integer   | not null, foreign key |
 | title       | varchar   | not null              |
 | textField   | text      | not null              |
+
+* userId references Users table
