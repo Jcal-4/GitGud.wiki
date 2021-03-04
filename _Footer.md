@@ -7,3 +7,13 @@
 | last_name     | varchar   | not null              |
 | password_hash | varchar   | not null              |
 | email         | varchar   | not null, unique      |
+
+
+## Posts
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| title       | varchar   | not null              |
+| textField   | text      | not null              |
