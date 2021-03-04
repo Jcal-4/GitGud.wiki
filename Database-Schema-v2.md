@@ -27,10 +27,10 @@
 
 
 ## Topics
-| column name | data type | details               |   |   |
-|-------------|-----------|-----------------------|---|---|
-| id          | integer   | not null, primary key |   |   |
-| name        | varchar   | not null              |   |   |
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | varchar   | not null              |
 
 
 
