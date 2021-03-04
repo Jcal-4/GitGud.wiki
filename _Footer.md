@@ -19,3 +19,15 @@
 | textField   | text      | not null              |
 
 * userId references Users table
+
+
+## TopicFollows
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| topicId     | integer   | not null, foreign key |
+
+* userId references Users table
+* topicId references Topics table
