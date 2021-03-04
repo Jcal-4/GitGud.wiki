@@ -1,47 +1,33 @@
-## Users
+# GitGud
 
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| first_name    | varchar   | not null              |
-| last_name     | varchar   | not null              |
-| password_hash | varchar   | not null              |
-| email         | varchar   | not null, unique      |
+### Description
 
+***
+* The app is a question-and-answer website for all things gaming. Users can share tips and tricks on 
+videogames, ask questions and discuss topics related to gaming. Users will also be able to customize their feed based on the topics they follow.
 
-## Posts
+### How to start a development environment
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| userId      | integer   | not null, foreign key |
-| title       | varchar   | not null              |
-| textField   | text      | not null              |
+***
 
-* userId references Users table
+### Technologies Used
 
+***
 
-## TopicFollows
+### Link to site
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| userId      | integer   | not null, foreign key |
-| topicId     | integer   | not null, foreign key |
+***
 
-* userId references Users table
-* topicId references Topics table
+### Link to Wiki docs
 
-| column name | data type | details               |   |   |
-|-------------|-----------|-----------------------|---|---|
-| id          | integer   | not null, primary key |   |   |
-| name        | varchar   | not null              |   |   |
+***
 
+### Discussion of two features that show off the team's technical abilities
 
+***
 
-##postsTopics
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| postId      | integer   | not null, foreign key |
-| topicId     | integer   | not null, foreign key |
+### Discussion of both challenges faced and the way the team solved them
+
+***
+
+### Code snippets to highlight the best code
