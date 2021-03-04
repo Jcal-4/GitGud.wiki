@@ -31,3 +31,8 @@
 
 * userId references Users table
 * topicId references Topics table
+
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| id          | integer   | not null, primary key |   |   |
+| name        | varchar   | not null              |   |   |
