@@ -4,7 +4,7 @@
 
 ***
 * Users can sign up, log in, and log out.
-* Users can use a demo log in to try the site
+* Users can use a demo login to try the site
 * Users can't use certain features without logging in(creating posts, up/downvote and 
 create comments)
 * Logged in users are directed to their profile page which displays your profile
@@ -35,7 +35,10 @@ settings, user's questions, and responses, user's topics and tags
 * All users can search a topic or question and the system will display a list of questions and topics related to
 that search
 
-### 6. Production README
+### 6. Answer questions
+* Logged-in users can comment on a post to answer the question
+
+### 7. Production README
 
 ***
 * Brief explanation of what the app is and does.
@@ -47,7 +50,7 @@ that search
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-### 7. Bonus Features
+### 8. Bonus Features
 
 ***
 * Logged in users can upvote/downvote questions and comments
@@ -55,3 +58,4 @@ that search
 * All users can see how many users have voted a question or comment.
 * Order comments by popularity(upvotes)
 * Logged in users can reply to comments
+* Logged-in users can follow topics
