@@ -31,12 +31,12 @@ POST /posts
 
 This page displays individual posts with associated comments, as well as a navigation bar with login/signup, logout buttons, and a search bar. If the logged-in user owns the post, this page also displays an edit and delete button. Logged-in users can comment on the post on this page. The logged-in owners of those comments can edit or delete them.
 
-GET /posts/:id
-POST api/posts/:id/comments
-DELETE /posts/:id
-DELETE api/comments/:id
-PUT api/comments/:id
-PUT /posts/:id
+* GET /posts/:id
+* POST api/posts/:id/comments
+* DELETE /posts/:id
+* DELETE api/comments/:id
+* PUT api/comments/:id
+* PUT /posts/:id
 
 ## /search
 
