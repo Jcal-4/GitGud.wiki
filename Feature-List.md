@@ -28,7 +28,7 @@ settings, user's questions, and responses, user's topics and tags
 
 ***
 * Logged in users can add topics to their questions
-* Logged in users can add topics to follow in their profile
+* Logged in users can add topics to follow in their profile(BONUS)
 * All users can click on topics to view a feed of questions related to that topic
 
 ### 5. Search topics and questions
