@@ -25,7 +25,7 @@ This page displays the ten most recent posts, as well as a navigation bar with l
 This page displays a form with which a logged-in user can craft a new post, as well as a navigation bar with login/signup, logout buttons
 and a search bar.
 
-POST /posts
+* POST /posts
 
 ## /posts/:id
 
@@ -42,7 +42,7 @@ This page displays individual posts with associated comments, as well as a navig
 
 This page will display the search results based on what the user searched
 
-GET /search
+* GET /search
 
 
 
