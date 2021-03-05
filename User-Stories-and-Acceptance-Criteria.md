@@ -68,5 +68,8 @@
            * So that I can read other peoples thoughts and responses
 
 * As a logged in or logged out user, I want to able to click a specific topic and view posts related to that topic
-    * When I'm on the / page:
+    * When I'm on the / page and I click on a topic:
+        * I can view posts related to that topic
+    * When I'm on the /posts/:id page and I click on a topic tagged in the post:
+        * I can view posts related to that topic
         
