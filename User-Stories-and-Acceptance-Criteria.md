@@ -70,6 +70,24 @@
 * As a logged in or logged out user, I want to able to click a specific topic and view posts related to that topic
     * When I'm on the / page and I click on a topic:
         * I can view posts related to that topic
+           * So that I can learn more about topics that I'm interested in 
     * When I'm on the /posts/:id page and I click on a topic tagged in the post:
         * I can view posts related to that topic
-        
+           * So that I can learn more about topics that I'm interested in 
+    * When I'm on the search results page after searching for a topic and I click on a topic:
+        * I can view posts related to that topic
+           * So that I can learn more about topics that I'm interested in 
+
+### Updating Posts
+
+* As a logged-in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that the post appears.
+   * When I'm on the / and /posts/:id pages:
+      * I can click "Edit" to make permanent changes to the question I have posted.
+         * So that I can make changes to my post.
+
+### Deleting Posts
+
+* As a logged-in user, I want to be able to delete my posts by clicking a Delete button associated with the post anywhere that post appears.
+   * When I'm on the / and /posts/:id pages:
+      * I can click "Delete" to permanently remove the question I have posted.
+         * So that when I don't want my question answered anymore, I can easily remove it.
