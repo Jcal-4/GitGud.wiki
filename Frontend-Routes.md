@@ -20,7 +20,7 @@ This page displays the ten most recent posts, as well as a navigation bar with l
 
 * GET /
 
-## /posts
+## /posts/create
 
 This page displays a form with which a logged-in user can craft a new post, as well as a navigation bar with login/signup, logout buttons
 and a search bar.
