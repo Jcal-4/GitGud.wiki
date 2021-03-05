@@ -78,6 +78,13 @@
         * I can view posts related to that topic
            * So that I can learn more about topics that I'm interested in 
 
+### Commenting on Posts
+
+* As a logged-in user, I want to be able to comment on any post
+   * When I'm on the /posts/:id page:
+      * I can write a comment to that specific post
+         * So that I can answer the question
+
 ### Updating Posts
 
 * As a logged-in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that the post appears.
