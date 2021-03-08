@@ -1,11 +1,11 @@
 ## Users
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null, primary key |
-| first_name    | varchar   | not null              |
-| last_name     | varchar   | not null              |
-| password_hash | varchar   | not null              |
-| email         | varchar   | not null, unique      |
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| id             | integer   | not null, primary key |
+| firstName      | varchar   | not null              |
+| lastName       | varchar   | not null              |
+| hashedPassword | varchar   | not null              |
+| emailAddress   | varchar   | not null, unique      |
 
 ## Posts
 | column name | data type | details               |
