@@ -7,12 +7,12 @@ This page displays a login form
 * GET /login
 * POST /login
 
-## /signup
+## /register
 
 ### Sign up page
 This page displays a signup form
-* GET /signup
-* POST /signup
+* GET /register
+* POST /register
 
 ## /
 
